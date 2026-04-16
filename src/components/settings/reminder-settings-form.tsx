@@ -61,7 +61,7 @@ export function ReminderSettingsForm({ settings, canEdit }: Props) {
           ))}
         </select>
         <p className="text-xs text-muted-foreground leading-relaxed">
-          "Today" uses this time zone&apos;s calendar date (not UTC midnight) so
+          &quot;Today&quot; uses this time zone&apos;s calendar date (not UTC midnight) so
           reminders align with how your team manages deadlines.
         </p>
       </div>

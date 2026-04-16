@@ -108,7 +108,7 @@ export function parseQuickAddInput(
     const span = tryWord[0];
     const mon = MONTHS[tryWord[1]!.toLowerCase()];
     const day = Number(tryWord[2]);
-    let year = tryWord[3] ? Number(tryWord[3]) : yNow;
+    const year = tryWord[3] ? Number(tryWord[3]) : yNow;
     if (!mon || !Number.isFinite(day)) {
       return { ok: false, error: "Could not read that date." };
     }
