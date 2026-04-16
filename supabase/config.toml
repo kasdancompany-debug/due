@@ -1,0 +1,12 @@
+# Minimal config for local Supabase CLI (db reset, migrations, seed).
+# See https://supabase.com/docs/guides/cli/config
+
+[api]
+enabled = true
+
+[db]
+major_version = 15
+
+[db.seed]
+enabled = true
+sql_paths = ["./seed.sql"]
